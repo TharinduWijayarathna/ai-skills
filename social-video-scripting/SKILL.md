@@ -9,6 +9,30 @@ Use this skill whenever the task is to plan, script, rewrite, critique or packag
 
 The core idea: on every feed platform the video is tested on a small audience first, and distribution expands only if people (1) stop instead of swiping, (2) keep watching, and (3) share/save/like. So the script is a sequence of retention decisions: every beat must earn the next one.
 
+## Reference files (read when they apply)
+
+- `references/human-scripting-process.md` — **read before drafting any script.** How experienced writers actually plan and write: idea mining, the one-sentence point, angle and emotion, beat outlines with the "but / therefore" check, ugly first draft, rewriting for the ear, removing machine-sounding copy, the director's pass, cold-read review, and a teardown method for reference videos. Follow its stages; SKILL.md §12 defines what to output.
+- `references/niche-playbooks.md` — **read when the video is for a specific industry or audience.** Viewer mindset, platforms, formats, hook starters, proof, CTAs, compliance traps and promotion tactics for B2B SaaS, e-commerce/DTC, mobile apps, local businesses, real estate, travel/hospitality, coaches/consultants/founder-led brands, finance, health/fitness/beauty and education, plus a general distribution playbook and a method for researching any other niche.
+
+## Context files (read first if they exist)
+
+- `.agents/product-marketing.md` (or `.claude/product-marketing.md`): product, audience, positioning, customer language, voice and a Learnings log of what has already been tested. Created by the **product-marketing** skill. Use it to fill the brief and skip questions it already answers; don't re-propose angles its Learnings say lost.
+- `about-me.md` and `voice.md` (project root): the presenter's background and how they talk. Created by the **voice-builder** skill. Write the spoken lines in that voice.
+
+## Related skills in this repo
+
+- **product-marketing**: build the shared context file before the first script for a new product.
+- **voice-builder**: capture a founder's or presenter's voice so scripts sound like them.
+- **social**: overall organic strategy, calendars and which platform/account to post from.
+- **ad-creative**: ad angles, headline/primary text, and creative iteration when ads fatigue.
+- **copy-editing**: sweep the VO and on-screen text for AI tells and flab before the read-aloud pass.
+- **video**: choose and run a production approach (screen recording, AI avatar, AI footage, programmatic video).
+- **short-form-ffmpeg-cookbook**: crop to 9:16, burn captions, trim/join hook variants and add music locally.
+
+## Workflow
+
+1. Brief (§1) → 2. Read `human-scripting-process.md`; if there's a niche, read its playbook in `niche-playbooks.md` (or run its "Researching any niche" method) → 3. Ideas and angle (§2) → 4. Beat outline with but/therefore check → 5. Hooks (§3) → 6. Draft with the structure (§4) → 7. Retention, length and CTA passes (§5–7) → 8. Rewrite for the ear and human voice → 9. Text, captions, safe zones (§8) → 10. Post package and promotion plan (§9 + the niche's promotion notes) → 11. Test plan (§10) → 12. Compliance (§11) → 13. Self-critique and deliver in the §12 format.
+
 ---
 
 ## 0. What the platforms actually reward (late 2026)
