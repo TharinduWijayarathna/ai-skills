@@ -274,10 +274,10 @@ Hook (stop / loop / qualify / promise) · First frame · Sound-off clarity · Br
 
 ---
 
-## 14. Production handoff (Eequate repos)
+## 14. Production handoff
 
-If the user's `promo-videos` repo is available, match the script to the pipeline that will make it:
-- **Real-app product demos (Niti):** OneTake kits in `onetake/` — write each UI beat as one action with a caption line (every on-screen step needs a `.caption()`), with zooms on the result. Use the demo agency/story data, never real customer data.
-- **Motion/templated videos:** Remotion compositions (`remotion/`) — express variable text (hook, captions, CTA) as props so hook variants render from one composition.
-- **HTML showreels/ads (Soshable):** `showreels/` scenes rendered with Playwright + ffmpeg — one scene per script beat; keep text inside the 9:16 safe zone.
-Follow each kit's own README/brief for brand colors, fonts and caption bar style.
+Shape the script for whatever will produce the video. Check the project for an existing pipeline, brand kit or video README first, and follow its colors, fonts and caption style.
+- **Filmed (talking head / UGC creator):** give the creator the hook lines word for word, the body as bullet beats they can say naturally, a shot list, and the on-screen text separately for the editor.
+- **Screen-recorded product demos:** write each UI beat as one action with one caption line, and say what to zoom on. Record with demo or seed data, never real customer data.
+- **Programmatic / templated video (Remotion, HTML scenes, After Effects templates):** make the variable text (hook, captions, CTA) inputs or props, so hook variants render from one template. One scene per script beat.
+- **Editor handoff (CapCut, Premiere, DaVinci):** export the A/V table plus an .srt of the captions, and mark the cut points and SFX cues.
